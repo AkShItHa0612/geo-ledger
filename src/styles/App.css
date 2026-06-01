@@ -1,0 +1,131 @@
+.app {
+  min-height: 100vh;
+  background: radial-gradient(
+    circle at top center,
+    #1f3557 0%,
+    #0d1730 45%,
+    #0b1224 100%
+  );
+  color: white;
+}
+
+.container {
+  width: 72%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding-top: 35px;
+  padding-bottom: 50px;
+}
+
+.title {
+  color: #29b8ff;
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: rgba(255, 255, 255, 0.65);
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.add-country-btn {
+  border: none;
+  cursor: pointer;
+  color: white;
+  font-weight: 600;
+  padding: 14px 26px;
+  border-radius: 10px;
+  background: linear-gradient(
+    90deg,
+    #1aa6ff,
+    #5d67ff
+  );
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.country-card {
+  margin-top: 28px;
+  background: #0f1b35;
+  border-radius: 16px;
+  padding: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.country-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.country-header h2 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.state-card {
+  border-left: 4px solid #20b6ff;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 14px;
+  border-radius: 10px;
+  margin-top: 12px;
+}
+
+.state-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.state-header h3 {
+  color: #cfe9ff;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-btn,
+.delete-btn,
+.add-btn {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+  color: white;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 12px;
+}
+
+.edit-btn {
+  background: #34496c;
+}
+
+.delete-btn {
+  background: #7b2d3d;
+}
+
+.add-btn {
+  background: #34496c;
+}
+
+.city-row {
+  background: #102040;
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.empty-text {
+  color: rgba(255, 255, 255, 0.4);
+  font-style: italic;
+  font-size: 14px;
+}
